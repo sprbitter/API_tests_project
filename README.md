@@ -21,7 +21,6 @@
 - **Python 3.11+**
 - **pytest** — фреймворк тестирования
 - **httpx** — HTTP-клиент
-- **vedro** — сценарный подход к тестам
 - **Allure** — отчёты о прохождении тестов
 - **JSON Schema** — валидация структуры ответов
 
@@ -108,5 +107,4 @@ allure serve allure-results
 ## 👤 Автор
 
 **Кирилл Забудский** — Middle QA Automation Engineer  
-Telegram: [@sprbitter](https://t.me/sprbitter)  
 Email: k.zabudskii@gmail.com
