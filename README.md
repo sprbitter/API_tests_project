@@ -23,6 +23,7 @@
 - **httpx** — HTTP-клиент
 - **Allure** — отчёты о прохождении тестов
 - **JSON Schema** — валидация структуры ответов
+- **python-dotenv** - для хранения base URL и credentials
 
 ---
 
